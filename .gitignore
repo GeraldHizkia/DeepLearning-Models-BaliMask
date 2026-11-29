@@ -15,6 +15,12 @@ checkpoints/
 Naskah_*.md
 *_train_*.md
 scratch/
+balimask-api/PANDUAN_API.md
+balimask-api/SIMPAN_BOBOT_KE_DRIVE.py
+balimask-api/JALANKAN.bat
+balimask-api/jalankan.ps1
+balimask-api/kurva/BACA_SAYA.txt
+balimask-api/weights/**/TARUH_BOBOT_DISINI.txt
 
 # Legacy raw notebook
 topeng.ipynb

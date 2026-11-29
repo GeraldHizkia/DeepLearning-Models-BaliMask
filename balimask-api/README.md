@@ -44,9 +44,8 @@ balimask-api/
 │   ├── architectures.py  ← kerangka model (disalin dari notebook)
 │   ├── inference.py      ← load model + preprocessing + prediksi
 │   └── main.py           ← endpoint FastAPI
-├── static/index.html     ← interface uji (HTML+CSS+JS murni)
-├── weights/              ← taruh file .pth di sini
-└── PANDUAN_API.md        ← penjelasan konsep, baca ini untuk belajar
+├── static/index.html     <- interface uji (HTML+CSS+JS murni)
+└── weights/              <- taruh file .pth di sini
 ```
 
 ## Environment variable (opsional)
